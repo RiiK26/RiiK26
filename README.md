@@ -4,7 +4,6 @@
 
 ## About Me
 - Just a hobby
-- Learning **C/C++**
 - Touch me: **[Check the section below! 👇](#connect-with-me)**
 
 <br> <img src="https://media1.tenor.com/m/94j7d6r8kNUAAAAC/scuba.gif" width="200" alt="Scuba meme GIF" />
