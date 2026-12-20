@@ -1,37 +1,28 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there,%20I'm%20RiiK!%20%F0%9F%91%8B&fontSize=50&animation=fadeIn&fontAlignY=50&desc=Welcome%20to%20my%20GitHub%20Profile!&descAlignY=75&descAlign=60" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Hi%20there,%20I'm%20RiiK!%20%F0%9F%91%8B&fontSize=50&animation=fadeIn&fontAlignY=50&desc=Welcome%20to%20my%20GitHub%20Profile!&descAlignY=75&descAlign=60" alt="Header" />
 </div>
 
-## About Me
-- Just a hobby
-- Touch me: **[Check the section below! 👇](#connect-with-me)**
 
-<br> <img src="https://media1.tenor.com/m/94j7d6r8kNUAAAAC/scuba.gif" width="200" alt="Scuba meme GIF" />
+## Current Projects
 
-
-## Tech Stack
-
-### Languages
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp" />
-  </a>
+<!-- PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/RiiK26/Otherworld-Legends"><img alt="Otherworld-Legends" src="./assets/projects/project-1.svg" width="400" /></a>
+  &nbsp;
+  <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-2.svg" width="400" /></a>
+  <br />
+  <a href="https://github.com/RiiK26/Evitania"><img alt="Evitania" src="./assets/projects/project-3.svg" width="400" /></a>
+  &nbsp;
+  <a href="https://github.com/RiiK26/PixelGun2-Cheetos"><img alt="PixelGun2-Cheetos" src="./assets/projects/project-4.svg" width="400" /></a>
 </p>
+<!-- PROJECTS:END -->
 
-### Platform
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arch,linux"/>
-  </a>
-</p>
-
-```bash
- _                                   _       ____ _______        __
-(_)  _   _ ___  ___    __ _ _ __ ___| |__   | __ )_   _\ \      / /
-| | | | | / __|/ _ \  / _` | '__/ __| '_ \  |  _ \ | |  \ \ /\ / / 
-| | | |_| \__ \  __/ | (_| | | | (__| | | | | |_) || |   \ V  V /  
-|_|  \__,_|___/\___|  \__,_|_|  \___|_| |_| |____/ |_|    \_/\_/ 
-```
+## Daily Random Cats
+<div align="center">
+<!-- CAT:START -->
+<img src="./assets/cats/catholeface-cathole.gif" width="100" alt="catholeface cathole" />
+<!-- CAT:END -->
+</div>
 
 ## Connect with Me
 
@@ -39,13 +30,8 @@
   <a href="https://discord.com/users/riik26">
     <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=black" alt="Discord" />
   </a>
-  <a href="mailto:syakirr266@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=syakirr266@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"
     alt="Email" />
   </a>
-</div>
-
-<br/>
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ItsMe-RiiK&label=Profile%20views&color=0e75b6&style=plastic" alt="Profile Views" />
 </div>

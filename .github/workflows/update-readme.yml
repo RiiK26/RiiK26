@@ -1,0 +1,58 @@
+name: Update README Profile
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily: projects + random cat
+    - cron: "0 12 * * *"  # every 12h: projects only
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/*.py
+      - .github/workflows/update-readme.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 #v7.1.0
+        with:
+          python-version: "3.14"
+
+      - name: Update README sections
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          MAX_PROJECTS: "4"
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 12 * * *" ]; then
+            MODE="projects"
+          else
+            MODE="all"
+          fi
+          python scripts/update_readme.py --mode "$MODE"
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain README.md assets/projects)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "RiiK26"
+          git config user.email "255512956+RiiK26@users.noreply.github.com"
+          git add README.md assets/projects
+          if [ "${{ github.event.schedule }}" = "0 12 * * *" ]; then
+            MSG="Update recent projects in README"
+          else
+            MSG="Update README profile"
+          fi
+          git commit -m "$MSG"
+          git push
