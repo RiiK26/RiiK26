@@ -7,20 +7,20 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/RiiK26/Otherworld-Legends"><img alt="Otherworld-Legends" src="./assets/projects/project-1.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/Dotfiles"><img alt="Dotfiles" src="./assets/projects/project-1.svg" width="400" /></a>
   &nbsp;
-  <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-2.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/Otherworld-Legends"><img alt="Otherworld-Legends" src="./assets/projects/project-2.svg" width="400" /></a>
   <br />
-  <a href="https://github.com/RiiK26/Evitania"><img alt="Evitania" src="./assets/projects/project-3.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-3.svg" width="400" /></a>
   &nbsp;
-  <a href="https://github.com/RiiK26/PixelGun2-Cheetos"><img alt="PixelGun2-Cheetos" src="./assets/projects/project-4.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/Evitania"><img alt="Evitania" src="./assets/projects/project-4.svg" width="400" /></a>
 </p>
 <!-- PROJECTS:END -->
 
 ## Daily Random Cats
 <div align="center">
 <!-- CAT:START -->
-<img src="./assets/cats/catholeface-cathole.gif" width="100" alt="catholeface cathole" />
+<img src="./assets/cats/eat-cat.gif" width="100" alt="eat cat" />
 <!-- CAT:END -->
 </div>
 
