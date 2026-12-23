@@ -7,13 +7,13 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/RiiK26/graft"><img alt="graft" src="./assets/projects/project-1.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/OwL-droid"><img alt="OwL-droid" src="./assets/projects/project-1.svg" width="400" /></a>
   &nbsp;
-  <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-2.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/Otherworld-Legends"><img alt="Otherworld-Legends" src="./assets/projects/project-2.svg" width="400" /></a>
   <br />
-  <a href="https://github.com/RiiK26/Dotfiles"><img alt="Dotfiles" src="./assets/projects/project-3.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/graft"><img alt="graft" src="./assets/projects/project-3.svg" width="400" /></a>
   &nbsp;
-  <a href="https://github.com/RiiK26/Otherworld-Legends"><img alt="Otherworld-Legends" src="./assets/projects/project-4.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-4.svg" width="400" /></a>
 </p>
 <!-- PROJECTS:END -->
 
