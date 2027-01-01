@@ -20,7 +20,7 @@
 ## Daily Random Cats
 <div align="center">
 <!-- CAT:START -->
-<img src="./assets/cats/vibing-cat.gif" width="100" alt="vibing cat" />
+<img src="./assets/cats/scuba.gif" width="100" alt="scuba" />
 <!-- CAT:END -->
 </div>
 
