@@ -7,9 +7,9 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/RiiK26/graft"><img alt="graft" src="./assets/projects/project-1.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/PixelGun2-Cheetos"><img alt="PixelGun2-Cheetos" src="./assets/projects/project-1.svg" width="400" /></a>
   &nbsp;
-  <a href="https://github.com/RiiK26/PixelGun2-Cheetos"><img alt="PixelGun2-Cheetos" src="./assets/projects/project-2.svg" width="400" /></a>
+  <a href="https://github.com/RiiK26/graft"><img alt="graft" src="./assets/projects/project-2.svg" width="400" /></a>
   <br />
   <a href="https://github.com/RiiK26/TaskBarHero-Cheetos"><img alt="TaskBarHero-Cheetos" src="./assets/projects/project-3.svg" width="400" /></a>
   &nbsp;
